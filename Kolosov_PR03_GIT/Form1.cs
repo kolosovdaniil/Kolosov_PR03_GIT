@@ -16,5 +16,10 @@ namespace Kolosov_PR03_GIT
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show($"Текущая дата и время: {DateTime.Now}");
+        }
     }
 }
